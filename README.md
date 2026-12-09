@@ -1,11 +1,17 @@
 # JLPT N1 備考資源整理
 
 > 最後整理：2026-12-09  
-> 目的：集中整理 JLPT N1 的官方題型、模擬練習、單字／文法／閱讀／聽力資源，並提供可持續執行的備考方式。
+> 目的：集中整理 JLPT N1 的官方題型、單字／文法、模擬練習、閱讀與聽力資源，並提供可持續執行的備考方式。
 
-## 最新更新
+## 最新更新：單字與文法
 
-本次新增 [2026 年 12 月最新資源整理](resources/2026-12-update.md)，包含官方 2026 實施指南、OK JLPT 分科與整份試卷練習、Boochi 免費原創題庫，以及 N1 高頻詞彙 PDF。第三方平台的題目數量與免費方案均以平台頁面為準，不代表 JLPT 官方認證。
+- [N1 單字整理](resources/n1-vocabulary.md)：OpenJLPT 開放資料集、N1 高頻詞彙 PDF、線上詞彙清單，以及 25 個單字複習示例。
+- [N1 文法整理](resources/n1-grammar.md)：OpenJLPT、Hanabira、kikiyomi 文法資源，以及 30 個句型示例、接續、例句與易混淆句型。
+- 注意：JLPT 官方沒有公布現行固定 N1 單字表或文法表。各網站的詞數與文法點數均屬第三方整理，請當作學習參考，而不是官方必考範圍。
+
+## 最新備考資源
+
+本次新增 [2026 年 12 月最新資源整理](resources/2026-12-update.md)，包含官方 2026 實施指南、OK JLPT 分科與整份試卷練習、Boochi 免費原創題庫，以及 N1 高頻詞彙 PDF。
 
 ## 從這裡開始
 
@@ -24,15 +30,14 @@
 
 | 類別 | 資源 | 用途 |
 |---|---|---|
+| 單字整理 | [N1 單字整理](resources/n1-vocabulary.md) | 詞彙資料來源與複習示例 |
+| 文法整理 | [N1 文法整理](resources/n1-grammar.md) | 文法資料來源、接續、例句與比較 |
 | 最新整理 | [2026 年 12 月更新](resources/2026-12-update.md) | 最新資源與使用建議 |
 | 官方題型 | [JLPT 官方樣題](https://www.jlpt.jp/e/samples/forlearners.html) | 熟悉 N1 各題型的出題形式 |
 | 官方完整練習 | [官方練習試題集](https://www.jlpt.jp/e/samples/sampleindex.html) | 練習詞彙、文法、閱讀、聽力，並核對答案與聽力原稿 |
-| 官方說明 | [教師用試題說明資料](https://www.jlpt.jp/e/reference/forteachers.html) | 了解題型與測驗設計 |
 | 官方指南 | [2026 年繁體中文資料下載](https://www.jlpt.jp/tw/reference/materials.html) | 查閱最新實施指南 |
-| 分科題庫 | [OK JLPT N1](https://okjlpt.com/en/n1/practice) | 按詞彙、文法、閱讀、聽力及題型練習；部分內容可能需要付費通行權 |
-| 完整模考 | [OK JLPT N1 歷屆卷](https://okjlpt.com/en/n1/papers) | 練習完整試卷與計時作答 |
+| 分科題庫 | [OK JLPT N1](https://okjlpt.com/en/n1/practice) | 按詞彙、文法、閱讀、聽力及題型練習 |
 | 免費練習 | [Boochi JLPT 題庫](https://app.boochi-engineer.net/siken/japanese-language-proficiency-test-siken?bsc_lang=en) | 補充原創練習題；不是官方歷屆試題 |
-| 社群整理 | [JLPT Resources GitHub](https://github.com/torresslol/jlpt-resources) | 查找詞彙整理、文法清單與線上練習入口 |
 
 更多說明與使用建議請見 [resources/README.md](resources/README.md)。
 
@@ -49,11 +54,12 @@
 ## 使用提醒
 
 - 官方樣題主要用來熟悉題型；官方練習試題集則提供更完整的練習內容。
-- 第三方網站的「歷屆題」或題數統計，請以網站自己的說明為準，不代表 JLPT 官方背書。
+- 第三方網站的詞彙分級、文法數量、題庫題數或詞頻統計，不代表 JLPT 官方背書。
 - 官方網站明確提醒，部分閱讀材料及聽力音檔涉及第三方著作權。請使用官方提供的下載頁面，不要把受著作權保護的題目或音檔重新上傳到本 Repository。
-- 本 Repository 以整理公開資源連結與個人讀書方法為主，不收錄未經授權的考題、教材或音檔。
+- 本 Repository 以整理公開資源連結與自行編寫的讀書方法、例句為主，不收錄未經授權的考題、教材或音檔。
 
 ## 更新紀錄
 
+- 2026-12-09：新增 N1 單字與文法專頁，整理第三方資料來源、單字搭配、文法接續與自編例句。
 - 2026-12-09：新增 2026 年 12 月資源更新頁，補充官方實施指南、第三方分科題庫與備考建議。
 - 2026-12-09：建立 N1 備考資源索引、官方資源入口與讀書規劃。
