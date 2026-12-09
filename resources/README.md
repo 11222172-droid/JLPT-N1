@@ -2,6 +2,8 @@
 
 最後檢查日期：2026-12-09
 
+**最新整理：** [2026 年 12 月 N1 最新資源更新](2026-12-update.md)，包含最新可用題庫、官方指南與練習安排。
+
 本頁將資源分成「官方資料」與「第三方補充練習」。兩者用途不同，請留意來源及付費條件。
 
 ## 一、官方資源（優先使用）
@@ -25,6 +27,7 @@ https://www.jlpt.jp/e/samples/sampleindex.html
 https://www.jlpt.jp/e/reference/forteachers.html
 
 - 可搭配官方樣題理解題型設計與測驗方向。
+- N1 說明資料 ZIP 包含 PPT 與 MP3。
 - 適合在開始大量刷題前先讀過一次。
 
 ### 4. 官方出版品資訊
@@ -33,28 +36,43 @@ https://www.jlpt.jp/e/reference/books.html
 - 可查詢官方練習試題集的出版資訊。
 - N1 Vol. 2：B5、100 頁、附 CD，出版社為 Bonjinsha，ISBN 978-4-89358-936-1。
 
+### 5. 2026 年官方實施指南（繁體中文）
+https://www.jlpt.jp/tw/reference/materials.html
+
+- 可下載 2026 年日本語能力試驗實施指南。
+- 報考時間、考場與應試規定，請以官方及當地考試承辦單位最新公告為準。
+
 ## 二、第三方練習與整理（補充使用）
 
-### 5. OK JLPT N1 分科練習
+### 6. OK JLPT N1 分科練習
 https://okjlpt.com/en/n1/practice
 
 - 網站目前列出 2010–2026 年 32 份試題、共 3,303 題的分科練習統計。
 - 分為詞彙、文法、閱讀、聽力，也能按題型練習。
-- 網站表示 2026 年 7 月試題可免費練習，其他內容可能需要通行權；請以網站當下顯示為準。
+- 網站表示 2026 年 7 月試題可免費練習，其他內容可能需要 pass；請以網站當下顯示為準。
 - 這是第三方平台，不是 JLPT 官方網站。
 
-### 6. Boochi JLPT 練習題庫
+### 7. OK JLPT N1 歷屆卷
+https://okjlpt.com/en/n1/papers
+
+- 網站列出 2010–2026 年 N1 試卷。
+- 提供計時模考、聽力音檔、答案解說與估分功能。
+- 部分試卷免費，其餘可能需要 pass；請以網站當下顯示為準。
+- 適合練習整份試卷與時間分配。
+
+### 8. Boochi JLPT 練習題庫
 https://app.boochi-engineer.net/siken/japanese-language-proficiency-test-siken?bsc_lang=en
 
-- 網站提供 N1–N5 練習題。
-- 網站說明其題目為依照 JLPT 題型設計的原創練習，不應當作官方歷屆考題。
-- 適合在官方樣題做完後，增加練習量。
+- 網站提供 N1–N5 共 2,500 題原創練習，頁面標示免費且不需註冊。
+- 提供詞彙、文法、閱讀、聽力分類練習及模擬測驗。
+- 頁面標示最近更新日期為 2026-12-07。
+- 題目依公開 JLPT 題型設計，並非官方歷屆考題。
 
-### 7. JLPT Resources（GitHub 社群整理）
+### 9. JLPT Resources（GitHub 社群整理）
 https://github.com/torresslol/jlpt-resources
 
 - 整理 N1–N5 的詞彙、文法、考試資訊及線上練習資源。
-- Repository 目前列有 N1 高頻詞彙 PDF 等資料。
+- Repository 列有 N1 高頻詞彙 PDF，標示整理 2010–2026 年 32 份考試資料中的 166 個詞。
 - 屬於第三方社群整理，詞頻統計與內容請自行核對，不代表官方考試範圍或官方背書。
 
 ## 三、怎麼安排練習
@@ -75,9 +93,11 @@ https://github.com/torresslol/jlpt-resources
 
 ## 來源
 
-- JLPT 官方練習試題集： https://www.jlpt.jp/e/samples/sampleindex.html
-- JLPT 官方樣題： https://www.jlpt.jp/e/samples/forlearners.html
-- JLPT 官方出版品資訊： https://www.jlpt.jp/e/reference/books.html
-- OK JLPT N1： https://okjlpt.com/en/n1/practice
-- Boochi JLPT： https://app.boochi-engineer.net/siken/japanese-language-proficiency-test-siken?bsc_lang=en
-- JLPT Resources： https://github.com/torresslol/jlpt-resources
+- JLPT 官方練習試題集：https://www.jlpt.jp/e/samples/sampleindex.html
+- JLPT 官方樣題：https://www.jlpt.jp/e/samples/forlearners.html
+- JLPT 官方出版品資訊：https://www.jlpt.jp/e/reference/books.html
+- JLPT 2026 繁體中文資料下載：https://www.jlpt.jp/tw/reference/materials.html
+- OK JLPT N1 分科練習：https://okjlpt.com/en/n1/practice
+- OK JLPT N1 歷屆卷：https://okjlpt.com/en/n1/papers
+- Boochi JLPT：https://app.boochi-engineer.net/siken/japanese-language-proficiency-test-siken?bsc_lang=en
+- JLPT Resources：https://github.com/torresslol/jlpt-resources
