@@ -3,6 +3,10 @@
 > 最後整理：2026-12-09  
 > 目的：集中整理 JLPT N1 的官方題型、模擬練習、單字／文法／閱讀／聽力資源，並提供可持續執行的備考方式。
 
+## 最新更新
+
+本次新增 [2026 年 12 月最新資源整理](resources/2026-12-update.md)，包含官方 2026 實施指南、OK JLPT 分科與整份試卷練習、Boochi 免費原創題庫，以及 N1 高頻詞彙 PDF。第三方平台的題目數量與免費方案均以平台頁面為準，不代表 JLPT 官方認證。
+
 ## 從這裡開始
 
 如果你還沒有完整掌握 N2，建議先確認 N2 文法與閱讀基礎，再逐步進入 N1。N1 不只是背大量高級單字，也需要練習長篇文章的論點判讀、抽象語彙、語氣差異，以及聽力中的資訊整合。
@@ -20,10 +24,13 @@
 
 | 類別 | 資源 | 用途 |
 |---|---|---|
+| 最新整理 | [2026 年 12 月更新](resources/2026-12-update.md) | 最新資源與使用建議 |
 | 官方題型 | [JLPT 官方樣題](https://www.jlpt.jp/e/samples/forlearners.html) | 熟悉 N1 各題型的出題形式 |
 | 官方完整練習 | [官方練習試題集](https://www.jlpt.jp/e/samples/sampleindex.html) | 練習詞彙、文法、閱讀、聽力，並核對答案與聽力原稿 |
 | 官方說明 | [教師用試題說明資料](https://www.jlpt.jp/e/reference/forteachers.html) | 了解題型與測驗設計 |
+| 官方指南 | [2026 年繁體中文資料下載](https://www.jlpt.jp/tw/reference/materials.html) | 查閱最新實施指南 |
 | 分科題庫 | [OK JLPT N1](https://okjlpt.com/en/n1/practice) | 按詞彙、文法、閱讀、聽力及題型練習；部分內容可能需要付費通行權 |
+| 完整模考 | [OK JLPT N1 歷屆卷](https://okjlpt.com/en/n1/papers) | 練習完整試卷與計時作答 |
 | 免費練習 | [Boochi JLPT 題庫](https://app.boochi-engineer.net/siken/japanese-language-proficiency-test-siken?bsc_lang=en) | 補充原創練習題；不是官方歷屆試題 |
 | 社群整理 | [JLPT Resources GitHub](https://github.com/torresslol/jlpt-resources) | 查找詞彙整理、文法清單與線上練習入口 |
 
@@ -48,4 +55,5 @@
 
 ## 更新紀錄
 
+- 2026-12-09：新增 2026 年 12 月資源更新頁，補充官方實施指南、第三方分科題庫與備考建議。
 - 2026-12-09：建立 N1 備考資源索引、官方資源入口與讀書規劃。
